@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/DWI/static/css/main.3431e75a.css",
+    "main.js": "/DWI/static/js/main.8bbc0a10.js",
+    "static/js/453.37630080.chunk.js": "/DWI/static/js/453.37630080.chunk.js",
+    "static/media/HeroSection.png": "/DWI/static/media/HeroSection.4c0b2cc8fae206c3888f.png",
+    "index.html": "/DWI/index.html",
+    "main.3431e75a.css.map": "/DWI/static/css/main.3431e75a.css.map",
+    "main.8bbc0a10.js.map": "/DWI/static/js/main.8bbc0a10.js.map",
+    "453.37630080.chunk.js.map": "/DWI/static/js/453.37630080.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3431e75a.css",
+    "static/js/main.8bbc0a10.js"
+  ]
+}
